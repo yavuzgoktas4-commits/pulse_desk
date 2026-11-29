@@ -21,7 +21,7 @@ gem "jbuilder"
 
 # Environment variable management (.env) and Telegram Bot integration
 gem "dotenv-rails"
-gem "telegram-bot-ruby", "~> 2.0"
+gem "telegram-bot-ruby", "~> 2.10"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
